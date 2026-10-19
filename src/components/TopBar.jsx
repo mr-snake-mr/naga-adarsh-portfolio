@@ -10,7 +10,7 @@ const NAV = [
 
 // ?v= is a cache-buster: bump it every time public/assets/resume.pdf is replaced,
 // otherwise browsers that already hold the old CV will not re-check for up to an hour.
-const RESUME = { label: 'cv ↓', href: '/assets/resume.pdf?v=2026-10-12', download: 'Naga_Adarsh_Resume.pdf' };
+const RESUME = { label: 'cv ↓', href: '/assets/resume.pdf?v=2026-10-19', download: 'Naga_Adarsh_Resume.pdf' };
 
 export default function TopBar() {
   const [open, setOpen] = useState(false);

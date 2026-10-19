@@ -1,10 +1,12 @@
 const PATENT = 'https://drive.google.com/file/d/1-oCO61LDZnqCTJXcOmF623QZO5dA4dUV/view';
 
 const STACK = [
-  { label: 'languages', items: 'python · java · sql · javascript' },
-  { label: 'ai/ml & cv', items: 'tensorflow · keras · opencv' },
-  { label: 'backend', items: 'fastapi · flask · redis · mysql' },
-  { label: 'tooling', items: 'docker · git · linux' },
+  { label: 'languages', items: 'python · java · sql · javascript · typescript' },
+  { label: 'backend', items: 'fastapi · flask · spring boot · rest apis' },
+  { label: 'frontend', items: 'react · next.js · html · css' },
+  { label: 'ai/ml & cv', items: 'tensorflow · keras · cnn · opencv' },
+  { label: 'retrieval & llm', items: 'faiss · colbert · sentence transformers · gemini' },
+  { label: 'data & tooling', items: 'mysql · redis (upstash) · docker · git · vercel' },
 ];
 
 // The 30-second scan. Same facts as before, but laid out as a data panel so it
@@ -14,7 +16,7 @@ const STACK = [
 const RECEIPTS = [
   { label: 'patent', value: 'IN202641004962 A1', href: PATENT, accent: 'light' },
   { label: 'sih', value: 'finalist ×2', accent: 'fire' },
-  { label: 'leetcode', value: '670+ solved', href: 'https://leetcode.com/naga_adarsh_s', accent: 'water' },
+  { label: 'leetcode', value: '730+ solved', href: 'https://leetcode.com/naga_adarsh_s', accent: 'water' },
   { label: 'codechef', value: '1700+ rating', href: 'https://www.codechef.com/users/mr_snake_mr', accent: 'wind' },
 ];
 
@@ -26,7 +28,7 @@ export default function Hero() {
         <div className="hero-meta">
           <span className="hero-status">
             <i className="status-dot" aria-hidden="true" />
-            open to internships
+            open to sde · full-stack · ai/ml roles
           </span>
           <span className="hero-meta-line">chennai, in · class of 2027</span>
         </div>
@@ -41,10 +43,10 @@ export default function Hero() {
             </h1>
 
             <p className="hero-lead">
-              Final-year IT undergrad in Chennai. I build computer-vision and
-              backend systems that actually run — a freshness detector published
-              as an Indian patent application, a search engine for research
-              papers, and a URL shortener that stays out of your way.
+              Final-year IT undergrad in Chennai, graduating 2027. I build
+              full-stack and AI systems in Python and React — a MobileNetV2
+              freshness model behind a published patent application, a FAISS and
+              ColBERT retrieval engine, and a Redis-cached URL shortener.
             </p>
 
             <div className="hero-actions">
@@ -111,7 +113,7 @@ export default function Hero() {
               </ul>
               <p className="receipt-note">
                 previously — web developer, Eagle Hi-Tech Softclou · freelance
-                site build for SubbaiH Tuition &amp; Daycare
+                five-page build for SubbaiH Tuition &amp; Daycare
               </p>
             </div>
           </aside>

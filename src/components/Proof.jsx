@@ -8,7 +8,7 @@ const PATENT = 'https://drive.google.com/file/d/1-oCO61LDZnqCTJXcOmF623QZO5dA4dU
 const BADGES = [
   {
     tag: 'patent',
-    title: 'Published Indian patent application IN202641004962 A1',
+    title: 'Published patent application IN202641004962 A1 — AI-based freshness detection',
     cls: 'b-light',
     href: PATENT,
   },
@@ -25,16 +25,16 @@ const BADGES = [
   },
   {
     tag: 'certification',
-    title: 'Cisco CCNA 1 · 2 · 3',
+    title: 'Cisco CCNA 1 · 2 · 3 — Networking Academy',
     cls: 'b-wind',
   },
 ];
 
 const PROFILES = [
-  { value: '670+', cap: 'problems solved on LeetCode', href: 'https://leetcode.com/naga_adarsh_s', cls: 'tile-fire', label: '670+ LeetCode problems' },
+  { value: '730+', cap: 'problems solved on LeetCode', href: 'https://leetcode.com/naga_adarsh_s', cls: 'tile-fire', label: '730+ LeetCode problems' },
   { value: '1700+', cap: 'CodeChef rating, division 2', href: 'https://www.codechef.com/users/mr_snake_mr', cls: 'tile-water', label: '1700+ CodeChef rating' },
-  { value: '750+', cap: 'problems tracked on Codolio', href: 'https://codolio.com/profile/fOaTXef', cls: 'tile-earth', label: '750+ problems on Codolio' },
-  { value: '92%', cap: 'model accuracy · 3,000+ freshness images', href: PATENT, cls: 'tile-light', label: '92% model accuracy — opens the patent application' },
+  { value: '870+', cap: 'problems across platforms on Codolio', href: 'https://codolio.com/profile/fOaTXef', cls: 'tile-earth', label: '870+ problems on Codolio' },
+  { value: '92%', cap: 'F2 on 3,000+ freshness images', href: PATENT, cls: 'tile-light', label: '92% F2 — opens the patent application' },
 ];
 
 const REPOS = [

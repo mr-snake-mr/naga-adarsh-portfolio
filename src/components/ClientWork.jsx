@@ -9,18 +9,19 @@ export default function ClientWork() {
           index="03"
           accent="earth"
           title="experience & college"
-          note="Paid work, a referral gig, and the degree that runs alongside them."
+          note="Two web roles, paid delivery, and the degree that runs alongside them."
         />
 
         <div className="client-grid">
           <article className="client-panel panel-earth" data-el="earth" data-component="client-panel">
-            <span className="when">sep 2025 — oct 2025 · freelance</span>
-            <h3>SubbaiH Tuition & Daycare</h3>
+            <span className="when">sep 2025 — oct 2025 · freelance · chennai</span>
+            <h3>Freelance Web Developer — SubbaiH Tuition & Daycare</h3>
             <p className="body">
-              A tuition and daycare centre in Chennai hired me through a college
-              referral to build their website — a responsive multi-page site
-              (home, about, services, blog, contact). Shipped for a ₹10,000
-              paid engagement.
+              Built a five-page site in HTML, CSS and JavaScript for a Chennai
+              tuition and daycare centre (home, about, services, blog, contact).
+              Handled requirements and delivery directly with the owner as a
+              ₹10,000 paid engagement, then deployed it to static hosting and
+              handed over written documentation.
             </p>
             <div className="card-links">
               <a
@@ -34,8 +35,9 @@ export default function ClientWork() {
             </div>
             <div className="facts">
               <span className="fact">html · css · javascript</span>
-              <span className="fact">responsive</span>
+              <span className="fact">five pages</span>
               <span className="fact">static hosting</span>
+              <span className="fact">owner handover</span>
             </div>
           </article>
 
@@ -44,39 +46,34 @@ export default function ClientWork() {
             <h3>Web Developer — Eagle Hi-Tech Softclou Pvt Ltd</h3>
             <ul className="points">
               <li>
-                Worked directly with clients to gather requirements and build 3
-                custom web pages — 2 responsive HTML5/CSS3 sites and 1 dynamic
-                React.js web page.
+                Gathered client requirements and built three sites — two
+                responsive HTML/CSS sites and one React app.
               </li>
               <li>
-                Engineered responsive, cross-browser user interfaces using React
-                components, state management and modern CSS layout techniques.
-              </li>
-              <li>
-                Delivered end-to-end web solutions on schedule, prioritizing
-                clean component architecture, fast load times and intuitive
-                UI/UX based on direct client feedback.
+                Built React components with state management and CSS layouts,
+                then checked cross-browser output.
               </li>
             </ul>
             <div className="facts">
               <span className="fact">react.js</span>
-              <span className="fact">html5 · css3</span>
+              <span className="fact">html · css</span>
               <span className="fact">javascript</span>
-              <span className="fact">responsive web design</span>
+              <span className="fact">cross-browser testing</span>
             </div>
           </article>
 
           <article className="client-panel panel-wind" data-el="wind" data-component="client-panel">
-            <span className="when">2023 — 2027</span>
-            <h3>B.Tech — Information Technology</h3>
+            <span className="when">2023 — 2027 (expected)</span>
+            <h3>B.Tech in Information Technology — Easwari Engineering College</h3>
             <p className="body">
-              Easwari Engineering College, Chennai. Most of my projects and
-              coursework sit in the AI/ML and backend space, with data
-              structures and system design as the base.
+              Chennai. Most of my projects and coursework sit in the full-stack,
+              AI/ML and backend space, with data structures and algorithms as the
+              base.
             </p>
             <div className="facts">
-              <span className="fact">CGPA 8.3/10</span>
+              <span className="fact">GPA 8.3/10</span>
               <span className="fact">chennai, in</span>
+              <span className="fact">2023 — 2027 (expected)</span>
             </div>
           </article>
         </div>

@@ -2,7 +2,7 @@ import { Github, Linkedin, Mail } from 'lucide-react';
 import { IconLink } from './ui';
 
 // Keep in step with TopBar: same file, same cache-buster.
-const RESUME = { href: '/assets/resume.pdf?v=2026-10-12', download: 'Naga_Adarsh_Resume.pdf' };
+const RESUME = { href: '/assets/resume.pdf?v=2026-10-19', download: 'Naga_Adarsh_Resume.pdf' };
 
 export default function Footer() {
   return (
@@ -20,7 +20,7 @@ export default function Footer() {
         </a>
 
         <p className="footer-meta">
-          open to internships &amp; placement roles · phone +91 90031 92319
+          open to sde, full-stack &amp; ai/ml internships or full-time roles · phone +91 90031 92319
         </p>
 
         <div className="footer-row">

@@ -58,7 +58,7 @@ site-header · nav-menu · open-sticker · deco-dot-cluster · hero · hero-chip
 
 ## Copy (numbers exact; claims precise)
 
-Claim language: patent = "published Indian patent application IN202641004962 A1"; SIH = "college-level finalist 2024 & 2025" (never "won"). Numbers allowed: 92%, 3,000+, 670+, 1700+, 750+, ₹10,000, 8.3/10, 2023–2027.
+Claim language: patent = "published Indian patent application IN202641004962 A1"; SIH = "college-level finalist 2024 & 2025" (never "won"). Numbers allowed: 92% F2, 3,000+, 730+, 1700+, 870+, ₹10,000, 8.3/10, 2023–2027, <100 ms, 30–40%.
 Project stories:
 - 01 "A CNN that judges fruit freshness in real time — 92% accurate on 3,000+ images and published as Indian patent application IN202641004962 A1." pill `92% accuracy · 3,000+ images`
 - 02 "A RAG engine that answers research questions from your own sources, so you stop reading forty papers to find one fact." pill `plain-language research answers`
