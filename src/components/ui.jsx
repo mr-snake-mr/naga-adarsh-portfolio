@@ -1,42 +1,28 @@
-// Shared UI primitives.
+// Shared primitives for the overprint system.
+//
+// PosterHead is the chapter masthead: a numbered slug, a display title with a
+// misregistered ghost set from the same string (so the two can never drift),
+// and a serif note that sits off to the side like a caption on a print.
 
-// Section heading: index chip + the element the section is built from +
-// hairline rule on top, then the oversized title and its note.
-// `id` is required so sections' aria-labelledby references actually resolve.
-// `accent` names the element, so the chip colour and the printed word can
-// never drift apart — there is only one value to change.
-export function SectionHeading({ id, index, accent = 'fire', title, note }) {
+export function PosterHead({ id, num, kicker, title, note, tone = 'ink' }) {
   return (
-    <div className="section-heading" data-component="section-heading">
-      {(index || accent) && (
-        <p className="eyebrow" data-accent={accent}>
-          {index && (
-            <span className="eyebrow-num" aria-hidden="true">
-              {index}
-            </span>
-          )}
-          {/* The element's NAME is gone on purpose: each element now has to be
-              legible from its own colour and its own motif alone. `accent` still
-              drives the chip and the motif, so there is one value to change. */}
-          <span className="eyebrow-rule" aria-hidden="true" />
-        </p>
-      )}
-      <h2 id={id}>{title}</h2>
-      {note && <p className="section-note">{note}</p>}
-    </div>
+    <header className={`poster-head poster-head--${tone}`}>
+      <p className="poster-slug">
+        <span className="poster-num" aria-hidden="true">{num}</span>
+        <span className="poster-kicker">{kicker}</span>
+      </p>
+      <h2 className="poster-title" id={id} data-ghost={title}>
+        {title}
+      </h2>
+      {note && <p className="poster-note">{note}</p>}
+    </header>
   );
 }
 
-export function IconLink({ href, label, children, text }) {
-  if (text) {
-    return (
-      <a className="icon-link icon-text" href={href} aria-label={label} target="_blank" rel="noopener noreferrer">
-        {children}
-      </a>
-    );
-  }
+export function IconLink({ href, label, children, text, tone }) {
+  const cls = `icon-link${text ? ' icon-link--text' : ''}${tone ? ` icon-link--${tone}` : ''}`;
   return (
-    <a className="icon-link" href={href} aria-label={label} target="_blank" rel="noopener noreferrer">
+    <a className={cls} href={href} aria-label={label} target="_blank" rel="noopener noreferrer">
       {children}
     </a>
   );

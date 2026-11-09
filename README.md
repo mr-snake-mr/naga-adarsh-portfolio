@@ -4,6 +4,11 @@ Source for my personal site — **live at [nag.is-a.dev](https://nag.is-a.dev/)*
 
 Naga Adarsh · final-year B.Tech IT student in Chennai · computer vision, retrieval and backend work.
 
+The site is built as **OVERPRINT — issue 01**: a maximalist stack of risograph
+posters (four inks, misregistration, halftone, ticker bands) over a strict grid,
+with every desktop chapter sized to exactly one screen. The old editorial design
+is gone; nothing from it is reused.
+
 - **Live site:** https://nag.is-a.dev/
 - **Design system + decisions:** [DESIGN.md](DESIGN.md)
 - **SEO/GEO audit and measurements:** [SEO-AUDIT.md](SEO-AUDIT.md)

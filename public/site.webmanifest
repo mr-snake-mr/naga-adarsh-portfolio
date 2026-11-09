@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "Naga Adarsh — AI & Backend Portfolio",
   "short_name": "nag",
   "description": "Computer-vision and backend projects by Naga Adarsh, with code, live demos and a published Indian patent application.",
@@ -6,8 +6,8 @@
   "scope": "/",
   "lang": "en",
   "dir": "ltr",
-  "background_color": "#F3EEE2",
-  "theme_color": "#F3EEE2",
+  "background_color": "#F2EAD9",
+  "theme_color": "#E4FF4F",
   "icons": [
     {
       "src": "/favicon.svg",
@@ -26,3 +26,4 @@
     }
   ]
 }
+

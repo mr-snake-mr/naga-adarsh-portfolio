@@ -1,23 +1,23 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 
 const NAV = [
-  { id: 'work', label: 'work', href: '#work' },
-  { id: 'play', label: 'demo', href: '#play' },
-  { id: 'client', label: 'experience', href: '#client' },
-  { id: 'proof', label: 'credentials', href: '#proof' },
-  { id: 'contact', label: 'contact', href: '#contact' },
+  { id: 'work', num: '01', label: 'work', href: '#work' },
+  { id: 'lab', num: '02', label: 'the lab', href: '#lab' },
+  { id: 'experience', num: '03', label: 'experience', href: '#experience' },
+  { id: 'credentials', num: '04', label: 'credentials', href: '#credentials' },
+  { id: 'contact', num: '05', label: 'contact', href: '#contact' },
 ];
 
 // ?v= is a cache-buster: bump it every time public/assets/resume.pdf is replaced,
 // otherwise browsers that already hold the old CV will not re-check for up to an hour.
-const RESUME = { label: 'cv ↓', href: '/assets/resume.pdf?v=2026-10-19', download: 'Naga_Adarsh_Resume.pdf' };
+const RESUME = { href: '/assets/resume.pdf?v=2026-10-19', download: 'Naga_Adarsh_Resume.pdf' };
 
 export default function TopBar() {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
   const [progress, setProgress] = useState(0);
 
-  // Reading-position bar. rAF-throttled, passive listener.
+  // Reading position, drawn as a printed rule filling up across the top.
   useEffect(() => {
     let raf = 0;
     const measure = () => {
@@ -39,7 +39,7 @@ export default function TopBar() {
     };
   }, []);
 
-  // Highlight the section the reader is currently inside.
+  // Highlight the chapter the reader is inside.
   useEffect(() => {
     const ids = ['top', ...NAV.map((item) => item.id)];
     const els = ids.map((id) => document.getElementById(id)).filter(Boolean);
@@ -52,78 +52,102 @@ export default function TopBar() {
           .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
         if (visible.length) setActive(visible[0].target.id);
       },
-      { rootMargin: '-15% 0px -70% 0px', threshold: 0 }
+      { rootMargin: '-20% 0px -65% 0px', threshold: 0 }
     );
 
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, []);
 
+  // The drawer is full-screen paper; do not let the page scroll behind it.
+  useEffect(() => {
+    if (!open) return undefined;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKey = (e) => {
+      if (e.key === 'Escape') setOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [open]);
+
   return (
-    <header className="topbar" data-component="site-header">
-      <div className="container">
-        <div className="topbar-row">
-          <a className="brand" href="#top">
-            naga adarsh
-          </a>
+    <header className="bar" data-component="site-header">
+      <div className="bar-in">
+        <a className="brand" href="#top" aria-label="Naga Adarsh, back to top">
+          <span className="brand-stamp" aria-hidden="true">na</span>
+          <span className="brand-name">naga adarsh</span>
+        </a>
 
-          <nav className="nav-desktop" aria-label="Primary">
-            <ul className="nav-list">
-              {NAV.map((item) => (
-                <li key={item.id}>
-                  <a
-                    className={`nav-link${active === item.id ? ' is-active' : ''}`}
-                    href={item.href}
-                    aria-current={active === item.id ? 'true' : undefined}
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <div className="topbar-right">
-            <span className="dot-cluster" aria-hidden="true">
-              <i /><i /><i />
-            </span>
-            <a className="cv-pill" href={RESUME.href} download={RESUME.download}>
-              {RESUME.label}
-            </a>
-            <button
-              type="button"
-              className="menu-btn"
-              aria-expanded={open}
-              aria-controls="menu-panel"
-              onClick={() => setOpen((v) => !v)}
-            >
-              {open ? 'close' : 'menu'}
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <nav className="menu-panel" id="menu-panel" aria-label="Mobile" data-component="nav-menu" hidden={!open}>
-        <div className="container">
+        <nav className="bar-nav" aria-label="Primary">
           <ul>
-            {[...NAV, { id: 'cv', ...RESUME }].map((item) => (
+            {NAV.map((item) => (
               <li key={item.id}>
                 <a
+                  className={`bar-link${active === item.id ? ' is-on' : ''}`}
                   href={item.href}
-                  onClick={() => setOpen(false)}
-                  {...(item.download ? { download: item.download } : {})}
+                  aria-current={active === item.id ? 'true' : undefined}
                 >
+                  <span className="bar-link-num" aria-hidden="true">{item.num}</span>
                   {item.label}
                 </a>
               </li>
             ))}
           </ul>
-        </div>
-      </nav>
+        </nav>
 
-      <div className="topbar-progress" aria-hidden="true">
+        <div className="bar-actions">
+          <a className="pill pill--cv" href={RESUME.href} download={RESUME.download}>
+            cv <span aria-hidden="true">↓</span>
+          </a>
+          <a className="pill pill--hire" href="mailto:nagaadarsh354@gmail.com?subject=Let%27s%20work%20together">
+            hire me <span aria-hidden="true">→</span>
+          </a>
+          <button
+            type="button"
+            className="bar-menu"
+            aria-expanded={open}
+            aria-controls="menu-panel"
+            onClick={() => setOpen((v) => !v)}
+          >
+            {open ? 'close' : 'menu'}
+          </button>
+        </div>
+      </div>
+
+      <div className="bar-progress" aria-hidden="true">
         <i style={{ transform: `scaleX(${progress})` }} />
+      </div>
+
+      <div className="drawer" id="menu-panel" hidden={!open} data-component="nav-menu">
+        <div className="drawer-in">
+          <p className="drawer-label">index / issue 01</p>
+          <ul className="drawer-list">
+            {NAV.map((item) => (
+              <li key={item.id}>
+                <a href={item.href} onClick={() => setOpen(false)}>
+                  <span aria-hidden="true">{item.num}</span>
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <div className="drawer-foot">
+            <a className="pill pill--hire" href={RESUME.href} download={RESUME.download}>
+              download cv <span aria-hidden="true">↓</span>
+            </a>
+            <a className="drawer-mail" href="mailto:nagaadarsh354@gmail.com">
+              nagaadarsh354@gmail.com
+            </a>
+            <p className="drawer-note">chennai, india · open to sde, full-stack and ai/ml roles</p>
+          </div>
+        </div>
       </div>
     </header>
   );
 }
+
+

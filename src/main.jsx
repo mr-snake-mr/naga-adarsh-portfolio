@@ -1,6 +1,7 @@
-import React from 'react';
+﻿import React from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import App from './App';
+import { initFit } from './fit';
 import './styles.css';
 
 // There is one theme. The six chapters are art-directed at six different
@@ -18,3 +19,6 @@ const app = (
 // that markup is hydrated rather than thrown away. Dev keeps the plain render.
 if (container.hasChildNodes()) hydrateRoot(container, app);
 else createRoot(container).render(app);
+
+initFit();
+
