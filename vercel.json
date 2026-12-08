@@ -1,5 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/business", "destination": "/business/index.html" },
+    { "source": "/business/", "destination": "/business/index.html" }
+  ],
   "redirects": [
     {
       "source": "/(.*)",
@@ -66,6 +70,21 @@
     {
       "source": "/about",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/for-business",
+      "destination": "/business",
+      "permanent": true
+    },
+    {
+      "source": "/hire",
+      "destination": "/business",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me",
+      "destination": "/business",
       "permanent": true
     }
   ],

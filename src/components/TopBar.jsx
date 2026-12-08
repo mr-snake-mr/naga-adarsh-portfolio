@@ -1,4 +1,5 @@
 ﻿import { useEffect, useState } from 'react';
+import ModeSwitch from './ModeSwitch';
 
 const NAV = [
   { id: 'work', num: '01', label: 'work', href: '#work' },
@@ -12,7 +13,7 @@ const NAV = [
 // otherwise browsers that already hold the old CV will not re-check for up to an hour.
 const RESUME = { href: '/assets/resume.pdf?v=2026-10-19', download: 'Naga_Adarsh_Resume.pdf' };
 
-export default function TopBar() {
+export default function TopBar({ onMode }) {
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState('');
   const [progress, setProgress] = useState(0);
@@ -100,6 +101,9 @@ export default function TopBar() {
         </nav>
 
         <div className="bar-actions">
+          {/* The mode setting. Recruiter is the page a CV links to, so that side
+              is always the default; business is one click away. */}
+          <ModeSwitch mode="recruiter" onChange={onMode} />
           <a className="pill pill--cv" href={RESUME.href} download={RESUME.download}>
             cv <span aria-hidden="true">↓</span>
           </a>
@@ -143,6 +147,9 @@ export default function TopBar() {
               nagaadarsh354@gmail.com
             </a>
             <p className="drawer-note">chennai, india · open to sde, full-stack and ai/ml roles</p>
+            <a className="drawer-mail" href="/business" onClick={(e) => { e.preventDefault(); setOpen(false); onMode('business'); }}>
+              need something built? business view →
+            </a>
           </div>
         </div>
       </div>
