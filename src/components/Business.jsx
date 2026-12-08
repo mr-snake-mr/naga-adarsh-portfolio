@@ -127,13 +127,18 @@ export default function Business({ mode, onMode }) {
               <article className="biz-pack">
                 <span className="biz-mono">01 · the site</span>
                 <h3 className="biz-h3">Website</h3>
-                <p className="biz-price">from ₹10,000<small>fixed, quoted in 24h</small></p>
+                <p className="biz-price">starts from ₹5,000<small>one page, price fixed in 24h</small></p>
                 <ul>
                   <li>Landing page, portfolio or a five-page business site</li>
                   <li>Built to load fast on a phone on mobile data, not on your office wifi</li>
                   <li>Contact form or WhatsApp button wired up and tested</li>
                   <li>Deployed on your domain and your account, not mine</li>
                 </ul>
+                <p className="biz-proof">
+                  <span className="biz-mono">proof</span>
+                  Five pages for a Chennai tuition and daycare centre: quoted, delivered, and
+                  handed over with notes the owner could follow without calling me back.
+                </p>
                 <div className="biz-when">5–10 days · one revision round</div>
               </article>
 
@@ -143,26 +148,37 @@ export default function Business({ mode, onMode }) {
                   <span className="biz-mono">most asked</span>
                 </div>
                 <h3 className="biz-h3">Full-stack app</h3>
-                <p className="biz-price">quoted<small>scope agreed, then fixed</small></p>
+                <p className="biz-price">quoted<small>priced by scope, agreed upfront</small></p>
                 <ul>
                   <li>React or Next.js in front; FastAPI, Flask or Spring Boot behind</li>
                   <li>Database, auth and the boring parts done properly</li>
                   <li>An admin view so you can see your own data without asking me</li>
                   <li>Deployed with every environment variable documented</li>
                 </ul>
+                <p className="biz-proof">
+                  <span className="biz-mono">proof</span>
+                  ClearDeal, my own backend: 14 tables, reversible migrations, money held in exact
+                  cents, and 330 tests at 92.59% coverage. The code is public.
+                </p>
                 <div className="biz-when">2–4 weeks · staged milestones</div>
               </article>
 
               <article className="biz-pack">
                 <span className="biz-mono">03 · the unfair bit</span>
                 <h3 className="biz-h3">AI feature</h3>
-                <p className="biz-price">quoted<small>after a 20-minute call</small></p>
+                <p className="biz-price">quoted<small>final price after a 20-minute call</small></p>
                 <ul>
                   <li>Search your own documents and answer from them</li>
                   <li>Image scoring — the model in my patent application</li>
                   <li>A model wired into a tool you already pay for</li>
                   <li>Accuracy measured on your data before I call it finished</li>
                 </ul>
+                <p className="biz-proof">
+                  <span className="biz-mono">proof</span>
+                  Freshness model: 92% F2 on 3,000+ images, now published patent application
+                  IN202641004962 A1. Document Q&amp;A: cross-encoder reranking added 30–40%
+                  answer precision in my own evaluation.
+                </p>
                 <div className="biz-when">1–3 weeks · measured accuracy</div>
               </article>
             </div>
@@ -249,10 +265,61 @@ export default function Business({ mode, onMode }) {
           </div>
         </section>
 
+        {/* ---------- faq ----------
+            Visible answers, not just schema. FAQPage markup that is not on the
+            page is a structured-data violation, and these are the five things a
+            buyer actually asks before they send a message. */}
+        <section className="biz-sec" id="faq">
+          <div className="biz-wrap">
+            <div className="biz-head">
+              <span className="biz-num">05 / questions</span>
+              <h2 className="biz-h2">The five things everyone asks.</h2>
+            </div>
+            <div className="biz-faq">
+              <details open>
+                <summary>How much does a website cost?</summary>
+                <p>
+                  Websites start from ₹5,000 for a single page. A five-page site, an app or an
+                  AI feature is priced per scope once I know what you need, and you get the
+                  number in writing within 24 hours before any work starts.
+                </p>
+              </details>
+              <details>
+                <summary>How long does it take?</summary>
+                <p>
+                  A single page is about 3 days. A five-page site is 5–10 days. A full-stack app
+                  is 2–4 weeks, and an AI feature 1–3 weeks, depending on your data.
+                </p>
+              </details>
+              <details>
+                <summary>Do I have to pay everything upfront?</summary>
+                <p>
+                  No. Half starts the work, the other half is due on delivery. You see the build
+                  on a live link the whole time.
+                </p>
+              </details>
+              <details>
+                <summary>Who owns the code when it is finished?</summary>
+                <p>
+                  You do. It is deployed to your domain and your accounts, with handover notes so
+                  you or another developer can change it without me.
+                </p>
+              </details>
+              <details>
+                <summary>Do you work with businesses outside Chennai?</summary>
+                <p>
+                  Yes. I am in Chennai on IST and work remotely with clients anywhere — calls in
+                  your working hours, updates in writing.
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
         {/* ---------- contact ---------- */}
         <section className="biz-contact" id="contact">
           <div className="biz-wrap">
-            <span className="biz-mono biz-signal">05 / start here</span>
+            <span className="biz-mono biz-signal">06 / start here</span>
             <h2 className="biz-h2 biz-h2--xl">
               Tell me what<br />should <em>exist.</em>
             </h2>

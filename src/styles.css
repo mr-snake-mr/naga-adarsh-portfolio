@@ -2949,3 +2949,62 @@ button {
 
 
 
+
+/* ---------- business mode: faq ---------- */
+
+.biz-faq { border-top: var(--biz-rule) solid var(--biz-ink); }
+.biz-faq details { border-bottom: var(--biz-rule) solid var(--biz-ink); }
+.biz-faq summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 16px 0;
+  padding-right: 34px;
+  position: relative;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(17px, 2.2vw, 22px);
+  line-height: 1.15;
+  text-transform: uppercase;
+  letter-spacing: 0.005em;
+}
+.biz-faq summary::-webkit-details-marker { display: none; }
+.biz-faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--mono);
+  font-size: 20px;
+  line-height: 1;
+  color: var(--biz-signal);
+}
+.biz-faq details[open] summary::after { content: '\2013'; }
+.biz-faq details p {
+  margin: 0;
+  padding: 0 0 18px;
+  max-width: 68ch;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.biz-faq summary:hover { color: var(--biz-signal); }
+.biz-faq summary:focus-visible { outline: 3px solid var(--biz-signal); outline-offset: 3px; }
+
+/* ---------- business mode: proof strip inside a package ---------- */
+
+.biz-proof {
+  margin: 0 0 16px;
+  padding-top: 12px;
+  border-top: 1.5px solid rgba(20, 16, 12, 0.22);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.biz-proof .biz-mono {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  /* Ink, not signal: at 9.5px the orange only reached about 3:1 on paper. */
+  color: var(--biz-ink);
+}
+

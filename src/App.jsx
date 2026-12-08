@@ -24,7 +24,10 @@ const META = {
   business: {
     title: 'Naga Adarsh · websites, apps and AI features for small business',
     description:
-      'Freelance builds from Chennai: websites from ₹10,000, full-stack apps and AI features. Fixed quote within 24 hours, handover notes included, deployed on your own accounts.',
+      // Kept identical to the prerendered description in scripts/prerender.mjs:
+      // this effect rewrites the tag on mode switch, and a mismatch would mean
+      // the page claims one price in the HTML and another after hydration.
+      'Freelance builds from Chennai: websites starting from ₹5,000, with full-stack apps and AI features priced per scope. Fixed price agreed in 24 hours, deployed on your own accounts, handover notes included.',
   },
 };
 
