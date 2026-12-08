@@ -301,6 +301,9 @@ button {
 
 .pill--cv { background: var(--paper-2); }
 .pill--hire { background: var(--acid); }
+/* Business-mode entry in the drawer: pink so it reads as a different
+   destination from the CV button sitting under it. */
+.pill--biz { background: var(--pink); color: var(--paper-2); }
 
 .link-arrow {
   display: inline-block;
@@ -2899,6 +2902,31 @@ button {
 .biz-footer a { font-size: 12px; text-decoration: none; border-bottom: 1.5px solid var(--biz-ink); }
 .biz-footer a:hover { background: var(--biz-signal); }
 
+/* ---------- business mode, the other builds ----------
+   Four cards, ruled like a job sheet rather than shadowed like the pricing
+   packs. The price cards are meant to look pressable; these are meant to look
+   checked. Different weight on purpose so the buyer's eye does not price them. */
+
+.biz-works {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: var(--biz-rule) solid var(--biz-ink);
+}
+.biz-work {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 26px 22px 0;
+  border-bottom: 1.5px solid rgba(20, 16, 12, 0.22);
+}
+.biz-work:nth-child(odd) { padding-right: 40px; border-right: 1.5px solid rgba(20, 16, 12, 0.22); }
+.biz-work:nth-child(even) { padding-left: 40px; padding-right: 0; }
+.biz-work .biz-h3 { margin: 8px 0 8px; font-size: 24px; }
+.biz-work p { margin: 0 0 14px; font-size: 13.5px; line-height: 1.55; max-width: 46ch; }
+/* inline-flex, not the default stretch: inside a flex column the anchor would
+   take the full column width and the orange rule would run to the edge. */
+.biz-work .biz-link { margin-top: auto; align-self: flex-start; font-size: 12px; }
+
 .biz :focus-visible { outline: 3px solid var(--biz-signal); outline-offset: 3px; }
 
 /* ---------- business mode, narrow ---------- */
@@ -2920,6 +2948,15 @@ button {
   .biz-hero { padding-top: 34px; }
   .biz-sec { padding: 40px 0; }
   .biz-h1 { font-size: clamp(42px, 13.5vw, 76px); }
+  /* One column: the vertical rule that separates columns 1 and 2 in the grid
+     now sits on the wrong side, so it goes and the bottom rules carry it. */
+  .biz-works { grid-template-columns: 1fr; }
+  .biz-work:nth-child(odd),
+  .biz-work:nth-child(even) {
+    padding: 22px 0;
+    border-right: 0;
+  }
+  .biz-work p { max-width: none; }
 }
 
 @media (max-width: 620px) {

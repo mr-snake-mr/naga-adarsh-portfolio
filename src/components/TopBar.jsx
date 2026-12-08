@@ -140,6 +140,17 @@ export default function TopBar({ onMode }) {
             ))}
           </ul>
           <div className="drawer-foot">
+            {/* The bar hides the mode switch under 700px so it cannot overflow a
+                phone. This is therefore the only way into business mode on
+                mobile, which means it has to look like a destination and not
+                like footer small print. */}
+            <a
+              className="pill pill--biz"
+              href="/business"
+              onClick={(e) => { e.preventDefault(); setOpen(false); onMode('business'); }}
+            >
+              need something built? business view <span aria-hidden="true">→</span>
+            </a>
             <a className="pill pill--hire" href={RESUME.href} download={RESUME.download}>
               download cv <span aria-hidden="true">↓</span>
             </a>
@@ -147,9 +158,6 @@ export default function TopBar({ onMode }) {
               nagaadarsh354@gmail.com
             </a>
             <p className="drawer-note">chennai, india · open to sde, full-stack and ai/ml roles</p>
-            <a className="drawer-mail" href="/business" onClick={(e) => { e.preventDefault(); setOpen(false); onMode('business'); }}>
-              need something built? business view →
-            </a>
           </div>
         </div>
       </div>

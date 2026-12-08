@@ -265,6 +265,87 @@ export default function Business({ mode, onMode }) {
           </div>
         </section>
 
+        {/* ---------- more work ----------
+            A buyer who has never heard of you is not buying a promise, they are
+            buying evidence. These four are the ones that survive a check: the
+            repo is public, the patent is published, and every number below is
+            the one already stated on the recruiter page. No demos that might be
+            dead — link the code and the patent, not a cold Hugging Face space. */}
+        <section className="biz-sec" id="work">
+          <div className="biz-wrap">
+            <div className="biz-head">
+              <span className="biz-num">04b / the other builds</span>
+              <h2 className="biz-h2">Everything else I have shipped.</h2>
+            </div>
+            <div className="biz-works">
+              <article className="biz-work">
+                <span className="biz-mono biz-dim">backend · solo build</span>
+                <h3 className="biz-h3">ClearDeal</h3>
+                <p>
+                  14 tables, reversible migrations, money held in exact cents, and 330 tests
+                  at 92.59% coverage. Nothing ships that a test cannot describe.
+                </p>
+                <a
+                  className="biz-link"
+                  href="https://github.com/mr-snake-mr/cleardeal"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  read the code →
+                </a>
+              </article>
+              <article className="biz-work">
+                <span className="biz-mono biz-dim">computer vision · patent</span>
+                <h3 className="biz-h3">Freshness Indicator</h3>
+                <p>
+                  A MobileNetV2 model that scores produce freshness from a photo — 92% F2 on
+                  3,000+ images. It is the subject of a published patent application.
+                </p>
+                <a
+                  className="biz-link"
+                  href="https://drive.google.com/file/d/1-oCO61LDZnqCTJXcOmF623QZO5dA4dUV/view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  read the patent application →
+                </a>
+              </article>
+              <article className="biz-work">
+                <span className="biz-mono biz-dim">search over your documents</span>
+                <h3 className="biz-h3">Scholar RAG Engine</h3>
+                <p>
+                  FAISS retrieval with ColBERT-style scoring and a cross-encoder reranker.
+                  The reranker added 30&ndash;40% answer precision in my evaluation.
+                </p>
+                <a
+                  className="biz-link"
+                  href="https://github.com/mr-snake-mr/scholar-rag-engine"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  read the code →
+                </a>
+              </article>
+              <article className="biz-work">
+                <span className="biz-mono biz-dim">speed, measured</span>
+                <h3 className="biz-h3">Nag-Link</h3>
+                <p>
+                  A URL shortener on React, FastAPI and Redis. Redirects resolve in under
+                  100&nbsp;ms, and caching cut lookup time by about 60%.
+                </p>
+                <a
+                  className="biz-link"
+                  href="https://nagssho.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  open it live →
+                </a>
+              </article>
+            </div>
+          </div>
+        </section>
+
         {/* ---------- faq ----------
             Visible answers, not just schema. FAQPage markup that is not on the
             page is a structured-data violation, and these are the five things a
