@@ -2702,25 +2702,6 @@ button {
 }
 .biz-head-note { margin: 0; font-size: 14px; max-width: 46ch; }
 
-/* ---------- evidence ---------- */
-
-.biz-stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border: var(--biz-rule) solid var(--biz-ink);
-  background: var(--biz-paper-2);
-}
-.biz-stats div { padding: 18px 16px; border-left: var(--biz-rule) solid var(--biz-ink); }
-.biz-stats div:first-child { border-left: 0; }
-.biz-stats b {
-  display: block;
-  font-family: var(--display);
-  font-weight: 400;
-  font-size: clamp(26px, 3.2vw, 38px);
-  line-height: 1;
-}
-.biz-stats span { display: block; margin-top: 7px; font-size: 12px; line-height: 1.45; }
-
 /* ---------- packages ---------- */
 
 .biz-packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
@@ -2942,9 +2923,6 @@ button {
 }
 
 @media (max-width: 760px) {
-  .biz-stats { grid-template-columns: 1fr 1fr; }
-  .biz-stats div:nth-child(3) { border-left: 0; }
-  .biz-stats div:nth-child(n + 3) { border-top: var(--biz-rule) solid var(--biz-ink); }
   .biz-hero { padding-top: 34px; }
   .biz-sec { padding: 40px 0; }
   .biz-h1 { font-size: clamp(42px, 13.5vw, 76px); }
@@ -2977,7 +2955,6 @@ button {
 
 @media (forced-colors: active) {
   .biz-pack,
-  .biz-stats,
   .biz-case,
   .biz-steps { border: 3px solid CanvasText; }
   .biz::after { display: none; }
@@ -3036,6 +3013,54 @@ button {
   font-size: 12.5px;
   line-height: 1.5;
 }
+/* A number is the fastest proof, so it gets the display face and sits above
+   the paragraph that qualifies it. */
+.biz-proof-lead {
+  display: block;
+  margin: 5px 0 8px;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.15;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+.biz-receipts {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
+.biz-receipts li {
+  position: relative;
+  padding: 5px 0 5px 12px;
+  border-top: 1px dotted rgba(20, 16, 12, 0.3);
+}
+.biz-receipts li:first-child { border-top: 0; padding-top: 0; }
+.biz-receipts li::before {
+  content: '·';
+  position: absolute;
+  left: 2px;
+  top: 4px;
+  font-family: var(--mono);
+}
+.biz-receipts li:first-child::before { top: 0; }
+.biz-proof-link {
+  display: inline-block;
+  /* The card is a flex column, so a bare inline-block still gets stretched
+     across the cross axis and the underline runs the full width. */
+  align-self: flex-start;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 1px;
+}
+.biz-proof-link::after { content: ' ↗'; }
+.biz-proof-link:hover { background: var(--biz-ink); color: var(--biz-paper-2); }
 .biz-proof .biz-mono {
   display: block;
   margin-bottom: 5px;

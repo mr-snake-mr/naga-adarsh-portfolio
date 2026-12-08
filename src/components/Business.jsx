@@ -83,39 +83,15 @@ export default function Business({ mode, onMode }) {
           </div>
         </div>
 
-        {/* ---------- evidence ---------- */}
-        <section className="biz-sec">
-          <div className="biz-wrap">
-            <div className="biz-head">
-              <span className="biz-num">01 / evidence</span>
-              <h2 className="biz-h2">Not promises. Receipts.</h2>
-            </div>
-            <div className="biz-stats">
-              <div>
-                <b>92%</b>
-                <span>F2 score on 3,000+ real images, in published patent application IN202641004962 A1</span>
-              </div>
-              <div>
-                <b>&lt;100ms</b>
-                <span>redirects on a URL shortener I shipped, still running</span>
-              </div>
-              <div>
-                <b>₹10k</b>
-                <span>what a real client paid for a five-page site, start to handover</span>
-              </div>
-              <div>
-                <b>730+</b>
-                <span>algorithm problems solved, so the code holds up when traffic arrives</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
+        {/* No standalone evidence strip here on purpose. An F2 score, a redirect
+            latency and an algorithm count are recruiter metrics: a shop owner
+            cannot price any of them. The receipts live inside each offer
+            instead, where they answer a question the buyer already has. */}
         {/* ---------- what you can buy ---------- */}
         <section className="biz-sec">
           <div className="biz-wrap">
             <div className="biz-head">
-              <span className="biz-num">02 / what you can buy</span>
+              <span className="biz-num">01 / what you can buy</span>
               <h2 className="biz-h2">Three ways to hire me.</h2>
               <p className="biz-head-note">
                 Every one is a fixed price agreed before work starts. No hourly billing, no
@@ -134,11 +110,28 @@ export default function Business({ mode, onMode }) {
                   <li>Contact form or WhatsApp button wired up and tested</li>
                   <li>Deployed on your domain and your account, not mine</li>
                 </ul>
-                <p className="biz-proof">
+                <div className="biz-proof">
                   <span className="biz-mono">proof</span>
-                  Five pages for a Chennai tuition and daycare centre: quoted, delivered, and
-                  handed over with notes the owner could follow without calling me back.
-                </p>
+                  <b className="biz-proof-lead">₹10,000 · five pages, paid, handed over</b>
+                  <ul className="biz-receipts">
+                    <li>
+                      A Chennai tuition and daycare centre. Quoted before a line was written:
+                      home, about, services, blog, contact.
+                    </li>
+                    <li>
+                      Handover notes the owner still edits without calling me. Plus three more
+                      client sites built in-house at Eagle Hi-Tech.
+                    </li>
+                  </ul>
+                  <a
+                    className="biz-proof-link"
+                    href="https://drive.google.com/file/d/1pUfP7mcnX1AhtBRK5o1q-XyZDtyGZ6cA/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    read the handover doc
+                  </a>
+                </div>
                 <div className="biz-when">5–10 days · one revision round</div>
               </article>
 
@@ -155,11 +148,28 @@ export default function Business({ mode, onMode }) {
                   <li>An admin view so you can see your own data without asking me</li>
                   <li>Deployed with every environment variable documented</li>
                 </ul>
-                <p className="biz-proof">
+                <div className="biz-proof">
                   <span className="biz-mono">proof</span>
-                  ClearDeal, my own backend: 14 tables, reversible migrations, money held in exact
-                  cents, and 330 tests at 92.59% coverage. The code is public.
-                </p>
+                  <b className="biz-proof-lead">330 tests · 92.59% coverage · 14 tables</b>
+                  <ul className="biz-receipts">
+                    <li>
+                      ClearDeal, my own backend: reversible migrations, money in exact cents and
+                      no floats anywhere. MIT, and the repo is public.
+                    </li>
+                    <li>
+                      MeaningLock: 95 files with acceptance criteria and a risk register written
+                      before any code existed.
+                    </li>
+                  </ul>
+                  <a
+                    className="biz-proof-link"
+                    href="https://github.com/mr-snake-mr/cleardeal"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    read the ClearDeal repo
+                  </a>
+                </div>
                 <div className="biz-when">2–4 weeks · staged milestones</div>
               </article>
 
@@ -173,12 +183,28 @@ export default function Business({ mode, onMode }) {
                   <li>A model wired into a tool you already pay for</li>
                   <li>Accuracy measured on your data before I call it finished</li>
                 </ul>
-                <p className="biz-proof">
+                <div className="biz-proof">
                   <span className="biz-mono">proof</span>
-                  Freshness model: 92% F2 on 3,000+ images, now published patent application
-                  IN202641004962 A1. Document Q&amp;A: cross-encoder reranking added 30–40%
-                  answer precision in my own evaluation.
-                </p>
+                  <b className="biz-proof-lead">92% F2 · on 3,000+ real images</b>
+                  <ul className="biz-receipts">
+                    <li>
+                      Published patent application IN202641004962 A1, for the freshness model that
+                      scores produce from a photo.
+                    </li>
+                    <li>
+                      FreshAI is live on Cloudflare Workers — LLaVA vision plus Llama 3.3 70B.
+                      Not a screenshot; open it and use it.
+                    </li>
+                  </ul>
+                  <a
+                    className="biz-proof-link"
+                    href="https://cf-ai-freshness-assistant.nagaadarsh354.workers.dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    try the live model
+                  </a>
+                </div>
                 <div className="biz-when">1–3 weeks · measured accuracy</div>
               </article>
             </div>
@@ -199,7 +225,7 @@ export default function Business({ mode, onMode }) {
         <section className="biz-sec">
           <div className="biz-wrap">
             <div className="biz-head">
-              <span className="biz-num">03 / how it works</span>
+              <span className="biz-num">02 / how it works</span>
               <h2 className="biz-h2">Four steps. No meetings you don&rsquo;t need.</h2>
             </div>
             <div className="biz-steps">
@@ -227,7 +253,7 @@ export default function Business({ mode, onMode }) {
         <section className="biz-sec">
           <div className="biz-wrap">
             <div className="biz-head">
-              <span className="biz-num">04 / a real one</span>
+              <span className="biz-num">03 / a real one</span>
               <h2 className="biz-h2">Tuition centre, Chennai.</h2>
             </div>
             <div className="biz-case">
@@ -274,7 +300,7 @@ export default function Business({ mode, onMode }) {
         <section className="biz-sec" id="work">
           <div className="biz-wrap">
             <div className="biz-head">
-              <span className="biz-num">04b / the other builds</span>
+              <span className="biz-num">03b / the other builds</span>
               <h2 className="biz-h2">Everything else I have shipped.</h2>
             </div>
             <div className="biz-works">
@@ -353,7 +379,7 @@ export default function Business({ mode, onMode }) {
         <section className="biz-sec" id="faq">
           <div className="biz-wrap">
             <div className="biz-head">
-              <span className="biz-num">05 / questions</span>
+              <span className="biz-num">04 / questions</span>
               <h2 className="biz-h2">The five things everyone asks.</h2>
             </div>
             <div className="biz-faq">
@@ -400,7 +426,7 @@ export default function Business({ mode, onMode }) {
         {/* ---------- contact ---------- */}
         <section className="biz-contact" id="contact">
           <div className="biz-wrap">
-            <span className="biz-mono biz-signal">06 / start here</span>
+            <span className="biz-mono biz-signal">05 / start here</span>
             <h2 className="biz-h2 biz-h2--xl">
               Tell me what<br />should <em>exist.</em>
             </h2>
