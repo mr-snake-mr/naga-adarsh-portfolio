@@ -158,10 +158,21 @@
             "about": { "@id": "https://nag.is-a.dev/#person" },
             "mainEntity": { "@id": "https://nag.is-a.dev/#person" },
             "hasPart": [
+              { "@id": "https://nag.is-a.dev/#cleardeal" },
               { "@id": "https://nag.is-a.dev/#freshness-indicator" },
               { "@id": "https://nag.is-a.dev/#scholar-rag-engine" },
               { "@id": "https://nag.is-a.dev/#nag-link-shortener" }
             ]
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "https://nag.is-a.dev/#cleardeal",
+            "name": "ClearDeal",
+            "description": "A freelancer's agreement stored as versioned sections, with a scope check whose citations must resolve to a real clause or be marked as unclear. FastAPI, SQLAlchemy, Alembic, PayPal Orders v2, 330 tests.",
+            "codeRepository": "https://github.com/mr-snake-mr/cleardeal",
+            "programmingLanguage": "Python",
+            "keywords": "FastAPI, SQLAlchemy, Alembic, PayPal, pytest, scope check",
+            "author": { "@id": "https://nag.is-a.dev/#person" }
           },
           {
             "@type": "SoftwareSourceCode",
@@ -187,7 +198,7 @@
             "@type": "SoftwareSourceCode",
             "@id": "https://nag.is-a.dev/#nag-link-shortener",
             "name": "Nag-Link Shortener",
-            "description": "A URL shortener with custom slugs: serverless edge functions handle the redirect path and Upstash Redis caching keeps lookups fast.",
+            "description": "A URL shortener in Next.js: route handlers mint a slug with nanoid, write the target to Upstash Redis with a 90-day expiry, and answer the redirect straight from that key.",
             "codeRepository": "https://github.com/mr-snake-mr/nag-shortener",
             "programmingLanguage": "TypeScript",
             "keywords": "url shortener, serverless, Redis, Next.js",

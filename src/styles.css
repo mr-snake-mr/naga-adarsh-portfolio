@@ -1046,7 +1046,7 @@ button {
 
 .work-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(18px, 2.2vw, 30px);
   align-items: stretch;
 }
@@ -1066,11 +1066,13 @@ button {
 .work-card--pink { --card-bg: var(--pink); --card-fg: var(--ink); }
 .work-card--blue { --card-bg: var(--blue); --card-fg: var(--paper); }
 .work-card--acid { --card-bg: var(--acid); --card-fg: var(--ink); }
+.work-card--orange { --card-bg: var(--orange); --card-fg: var(--ink); }
 
-/* three posters pinned to the same wall, each nudged off the square */
+/* four posters pinned to the same wall, each nudged off the square */
 .work-card--p1 { transform: rotate(-1.1deg); }
 .work-card--p2 { transform: rotate(0.8deg) translateY(10px); }
 .work-card--p3 { transform: rotate(-0.6deg); }
+.work-card--p4 { transform: rotate(0.9deg) translateY(10px); }
 
 .work-card:hover {
   transform: translateY(-5px) rotate(0deg);
@@ -2278,7 +2280,8 @@ button {
 @media (max-width: 900px) {
   .work-card--p1,
   .work-card--p2,
-  .work-card--p3 {
+  .work-card--p3,
+  .work-card--p4 {
     grid-column: 1 / -1;
     margin-top: 0;
     transform: none;

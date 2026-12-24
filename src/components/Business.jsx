@@ -163,6 +163,14 @@ export default function Business({ mode, onMode }) {
                   </ul>
                   <a
                     className="biz-proof-link"
+                    href="https://cleardeal.onrender.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    open the ClearDeal demo
+                  </a>
+                  <a
+                    className="biz-proof-link"
                     href="https://github.com/mr-snake-mr/cleardeal"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -313,6 +321,14 @@ export default function Business({ mode, onMode }) {
                 </p>
                 <a
                   className="biz-link"
+                  href="https://cleardeal.onrender.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  open the demo →
+                </a>
+                <a
+                  className="biz-link"
                   href="https://github.com/mr-snake-mr/cleardeal"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -356,8 +372,8 @@ export default function Business({ mode, onMode }) {
                 <span className="biz-mono biz-dim">speed, measured</span>
                 <h3 className="biz-h3">Nag-Link</h3>
                 <p>
-                  A URL shortener on React, FastAPI and Redis. Redirects resolve in under
-                  100&nbsp;ms, and caching cut lookup time by about 60%.
+                  A URL shortener on Next.js, React and Redis. A redirect is one Redis read
+                  and a 307, and in my own timing it resolves in under 100&nbsp;ms.
                 </p>
                 <a
                   className="biz-link"

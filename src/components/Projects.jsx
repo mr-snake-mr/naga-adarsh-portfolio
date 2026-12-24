@@ -3,6 +3,27 @@ import { PosterHead } from './ui';
 const PROJECTS = [
   {
     numeral: '01',
+    tone: 'orange',
+    kind: 'backend · verifiable scope',
+    title: 'ClearDeal',
+    href: 'https://github.com/mr-snake-mr/cleardeal',
+    story: 'An agreement kept as versioned sections, so a client\u2019s request can be checked against the one version you approved instead of argued about later.',
+    done: [
+      'Every claim the scope check makes has to cite a real clause and quote text that exists in that section, or it is marked NEEDS_CLARIFICATION instead of guessed at.',
+      'Money in exact cents, 14 tables, migrations that run backwards, PayPal Orders v2 with verified webhook signatures.',
+      'Wrote the API, schema, migrations and tests myself: 330 tests, 92.59% coverage, ruff clean.',
+    ],
+    metric: '330 tests',
+    metricSub: '92.59% coverage, 14 tables',
+    links: [
+      { label: 'live demo', href: 'https://cleardeal.onrender.com/' },
+      { label: 'view code', href: 'https://github.com/mr-snake-mr/cleardeal' },
+    ],
+    note: 'free tier sleeps, first load takes a minute',
+    tags: ['python', 'fastapi', 'sqlalchemy', 'alembic', 'paypal', 'pytest'],
+  },
+  {
+    numeral: '02',
     tone: 'pink',
     kind: 'computer vision · patent',
     title: 'AI-Based Freshness Indicator',
@@ -23,7 +44,7 @@ const PROJECTS = [
     tags: ['python', 'tensorflow', 'keras', 'opencv', 'flask', 'react'],
   },
   {
-    numeral: '02',
+    numeral: '03',
     tone: 'blue',
     kind: 'retrieval-augmented qa',
     title: 'Scholar RAG Engine',
@@ -44,18 +65,18 @@ const PROJECTS = [
     tags: ['python', 'fastapi', 'faiss', 'colbert', 'sentence transformers'],
   },
   {
-    numeral: '03',
+    numeral: '04',
     tone: 'acid',
     kind: 'full stack + caching',
     title: 'Nag-Link URL Shortener',
     href: 'https://github.com/mr-snake-mr/nag-shortener',
-    story: 'A URL shortener with custom slugs. React and TypeScript on the front, FastAPI behind it, Redis for caching.',
+    story: 'A URL shortener in Next.js. React and TypeScript on the front, route handlers on the server, Upstash Redis for storage.',
     done: [
-      'Built the React and TypeScript front end on a FastAPI service, with Upstash Redis handling storage and caching.',
-      'Redirects resolve in under 100 ms on Vercel. Redis caching cut lookup time by about 60%.',
+      'POST /api/shorten mints a slug and writes the target to Redis with a 90-day expiry; GET /<slug> answers a 307 straight from that key.',
+      'The page keeps your own history in localStorage and copies the link; the redirect path itself is one Redis read.',
     ],
     metric: '<100 ms',
-    metricSub: 'redirects',
+    metricSub: 'redirects, own timing',
     links: [
       { label: 'view code', href: 'https://github.com/mr-snake-mr/nag-shortener' },
       { label: 'live demo', href: 'https://nagssho.vercel.app' },
