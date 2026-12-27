@@ -1,7 +1,7 @@
 # naga-adarsh-portfolio
 
 <p align="center">
-  <a href="https://nag.is-a.dev/"><img src="https://img.shields.io/badge/LIVE_SITE-OPEN_NAG.IS-A.DEV-00E676?style=for-the-badge&amp;labelColor=043C2A&amp;logo=googlechrome&amp;logoColor=white" alt="Open the live live_site" height="46"></a>
+  <a href="https://nag.is-a.dev/"><img src="https://img.shields.io/badge/LIVE_SITE-OPEN_NAG.IS-A.DEV-00E676?style=for-the-badge&amp;labelColor=043C2A&amp;logo=googlechrome&amp;logoColor=white" alt="Open the live site" height="46"></a>
 </p>
 
 <h3 align="center"><a href="https://nag.is-a.dev/">&#9654; Live site: nag.is-a.dev</a></h3>
